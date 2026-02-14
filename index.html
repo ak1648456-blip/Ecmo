@@ -1,0 +1,154 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ezmora Realty | Luxury Homes Mumbai</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    background: #000;
+    color: #fff;
+}
+
+header {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    color: #D4AF37;
+}
+
+header p {
+    font-size: 20px;
+    margin: 20px 0;
+}
+
+.btn {
+    padding: 12px 30px;
+    border: 2px solid #D4AF37;
+    color: #D4AF37;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #D4AF37;
+    color: #000;
+}
+
+section {
+    padding: 60px 10%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: #D4AF37;
+}
+
+.projects {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: #111;
+    border: 1px solid #D4AF37;
+    width: 300px;
+    padding: 20px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, select {
+    padding: 12px;
+    border: none;
+}
+
+button {
+    padding: 12px;
+    background: #D4AF37;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Ezmora Realty</h1>
+    <p>Luxury Homes in Mumbai Under 1Cr</p>
+    <a href="#contact" class="btn">Get Brochure</a>
+</header>
+
+<section>
+    <h2 class="section-title">Featured Projects</h2>
+    <div class="projects">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6">
+            <h3>Kandivali Premium</h3>
+            <p>2 BHK Starting 85L</p>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1598928506311-c55ded91a20b">
+            <h3>Thane Heights</h3>
+            <p>2 BHK Starting 78L</p>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be">
+            <h3>Navi Mumbai Elite</h3>
+            <p>1 & 2 BHK Starting 65L</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Book Free Consultation</h2>
+    <form action="https://formspree.io/f/mdalgozy" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="tel" name="phone" placeholder="Phone Number" required>
+        <select name="budget">
+            <option value="">Select Budget</option>
+            <option>50L - 70L</option>
+            <option>70L - 1Cr</option>
+        </select>
+        <button type="submit">Submit</button>
+    </form>
+</section>
+
+</body>
+</html>
